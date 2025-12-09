@@ -1,0 +1,70 @@
+.box1 {
+    color: red;
+}
+
+.box2 {
+    color: rgb(69, 69, 118);
+    text-align: center;
+    font-size: 30px;
+    border: 2px solid red;
+    background-color: rgb(98, 134, 181);
+   border-radius: 25px;
+}
+
+.box3 {
+    color: green;
+}
+.box4{ background-color: yellow;
+color: green;
+text-align: center;}
+.box5{background-color: yellow;
+color: green;
+text-align: center;}
+.box6{ color: green;}
+.box7{ width: 100%;}
+.box8{ color: green;}
+.btn {
+    width: 250px;
+    height: 50px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+.box9{background-color: yellow;
+color: green;
+text-align: center; }
+
+table {
+    width: 700px;
+    border: 1px solid red;
+}
+
+table th, table td {
+    border: 1px solid white;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+.th1 {
+    background-color: green;
+    text-align: center;
+    color: white;
+}
+
+.th2 {
+    background: blue;
+    text-align: center;
+    color: white;
+}
+.td1 {
+    background-color: red;
+    text-align: center;
+    color: white;
+}
+
+.td2 {
+    background-color: black;
+    text-align: center;
+    color: white;
+
+}
